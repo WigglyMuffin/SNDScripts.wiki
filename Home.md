@@ -18,7 +18,7 @@ To install the VAC library, follow these steps:
 ### Steps
 1. **Clone the Repository in a location convenient for you:**
     ```bash
-    git clone https://github.com/Vaziayu/SNDScripts.git
+    git clone https://github.com/WigglyMuffin/SNDScripts.git
     ```
 2. **Navigate to the Directory:**
     ```bash
@@ -57,8 +57,8 @@ Please read our [Contributing Guidelines](link-to-contributing-guidelines) for m
 
 ## Additional Resources
 
-- [Script examples](https://github.com/Vaziayu/SNDScripts/tree/main/Scripts)
-- [Discussing issues or bugs](https://github.com/Vaziayu/SNDScripts/issues)
+- [Script examples](https://github.com/WigglyMuffin/SNDScripts/tree/main/Scripts)
+- [Discussing issues or bugs](https://github.com/WigglyMuffin/SNDScripts/issues)
 - [SomethingNeedDoing repo](https://github.com/Jaksuhn/SomethingNeedDoing/)
 
 For a complete list of functions and their usage, please refer to our [VAC Function List](VAC-Function-List).
